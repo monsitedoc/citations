@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>À propos – Citations du jour</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,500&family=Manrope:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#EAF0F6; --surface:#F7FAFD; --ink:#16263D; --muted:#5B6B82; --accent:#2D55D6; --accent-ink:#fff; --line:#CBD6E4;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#101826; --surface:#18233A; --ink:#E8EEF8; --muted:#9AA9C0; --accent:#7C9CFF; --accent-ink:#101826; --line:#2B3A57; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#101826; --surface:#18233A; --ink:#E8EEF8; --muted:#9AA9C0; --accent:#7C9CFF; --accent-ink:#101826; --line:#2B3A57; color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.5}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:1.1rem;margin:0 0 2rem;color:var(--muted)}
+.hero{background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.5rem,5vw,3rem)}
+.quote{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.25;margin:0 0 1.25rem;max-width:34ch}
+.author{color:var(--muted);margin:0 0 1.75rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem}
+button{font:inherit;font-weight:600;border-radius:.7rem;border:1px solid var(--line);background:transparent;color:var(--ink);padding:.6rem 1rem;cursor:pointer}
+button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{width:100%;margin-top:2rem;font:inherit;padding:.65rem .9rem;border-radius:.7rem;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+input[type=search]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#more{margin-top:1rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1rem}
+.filters button{border-radius:2rem;padding:.4rem .9rem;font-weight:400}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:1rem 0;border-top:1px solid var(--line)}
+li p{margin:0;font-family:Newsreader,Georgia,serif;font-size:1.15rem}
+li small{display:block;color:var(--muted);font-family:Manrope,sans-serif;font-size:.85rem;margin-top:.2rem}
+li button{padding:.3rem .6rem;font-weight:400;flex:none}
+.note{color:var(--muted);font-size:.9rem;margin-top:1rem}
+@media (prefers-reduced-motion:no-preference){.quote{transition:opacity .25s}.quote.out{opacity:0}}
+
+nav.top{display:flex;flex-wrap:wrap;gap:1rem;margin:0 0 2rem;font-size:.95rem}
+nav.top a,footer a{color:var(--accent);text-decoration:none}
+nav.top a:hover,footer a:hover{text-decoration:underline}
+footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:1rem}
+article{background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.25rem,4vw,2.5rem)}
+article h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:1.4rem;margin:1.8rem 0 .5rem}
+article h2:first-child{margin-top:0}
+article p,article li{max-width:62ch}
+article ul{list-style:disc;padding-left:1.2rem;margin:.5rem 0}
+article li{display:list-item;border:0;padding:.15rem 0}
+.todo{background:#FFF3C4;color:#5A4500;padding:0 .25rem;border-radius:.25rem}
+h1.page{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:2rem;color:var(--ink);margin:0 0 1.25rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="top" aria-label="Navigation"><a href="index.html">Citations du jour</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a><a href="confidentialite.html">Confidentialité</a></nav>
+<h1 class="page">À propos</h1>
+<article>
+<h2>Le site</h2>
+<p>« Citations du jour » est un petit site gratuit qui affiche une citation à la fois, pour réfléchir, se motiver ou simplement partager un mot qui fait du bien. Chaque visite vous propose une nouvelle pensée, que vous pouvez copier, garder en favori ou retrouver par thème.</p>
+<h2>Ce que vous y trouverez</h2>
+<ul>
+<li>Des citations d’auteurs, de philosophes et d’écrivains, avec leur nom.</li>
+<li>Des proverbes et des passages bibliques, avec leur référence.</li>
+<li>Des pensées originales, signalées « Pensée originale », écrites pour le site.</li>
+</ul>
+<p>Les thèmes sont : Amour, Sagesse, Vie, Courage, Argent, Foi, Animé, Trahison et Biblique. Vous pouvez aussi chercher un mot ou un auteur grâce à la barre de recherche.</p>
+<h2>Une erreur ?</h2>
+<p>Si vous repérez une citation mal attribuée ou une faute, écrivez-nous depuis la page <a href="contact.html">Contact</a>. Nous corrigerons dès que possible.</p>
+<h2>Qui est derrière ce site ?</h2>
+<p>Le site est géré par <span class="todo">Mick Mawete</span>, <span class="todo">Kinshasa, RD Congo</span>. <span class="todo"></span></p>
+</article>
+<footer><span>© 2026 Citations du jour</span><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a><a href="confidentialite.html">Politique de confidentialité</a></footer>
+</main>
+</body>
+</html>
